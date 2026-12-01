@@ -52,8 +52,8 @@ public class ProfileTest {
         WebElement inputPassword = driver.findElement(AppiumBy.id(PAQUETE + ":id/etPassword"));
         WebElement btnConfirmarLogin = driver.findElement(AppiumBy.id(PAQUETE + ":id/btnLogin"));
 
-        inputUsuario.sendKeys("docente@florapp.com");
-        inputPassword.sendKeys("UserPass123");
+        inputUsuario.sendKeys("mirko@florapp.com");
+        inputPassword.sendKeys("mirko123");
         btnConfirmarLogin.click();
 
         // 2. Esperar que aparezca la barra de navegación o botón "Mi Perfil" en la Galería
